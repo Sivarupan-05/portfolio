@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>Siva Rupan K | Full-Stack Developer, AI Automation Enthusiast &amp; IoT Innovator</title>
+  <meta name="description" content="Professional portfolio of Siva Rupan K, an Electronics and Communication Engineering student and developer specializing in Full-Stack Web Development, Python, n8n AI workflows, and IoT solutions.">
+  <meta name="keywords" content="Siva Rupan K, Siva Rupan, Full Stack Developer, IoT Innovator, AI Automation, Chennai, Python Developer, ECE Student Portfolio, n8n Automation, Arduino">
+  <meta name="author" content="Siva Rupan K">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Siva Rupan K | Portfolio">
+  <meta property="og:description" content="Explore Siva Rupan K's projects in Full-Stack Web Development, IoT, and AI Workflows.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=1200&h=630&q=80">
+  <meta property="og:url" content="srupan005@gmail.com">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Siva Rupan K | Portfolio">
+  <meta name="twitter:description" content="Passionate ECE Undergraduate, Full-Stack Developer, and AI Automation Enthusiast.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/svgs/solid/laptop-code.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- AOS Animation CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       Preloader Screen
+       ========================================== -->
+  <div id="preloader">
+    <div class="logo-spinner">
+      <div class="logo-spinner-ring"></div>
+      <div class="logo-monogram">SR</div>
+    </div>
+    <div class="preloader-text">Loading Experience</div>
+  </div>
+
+  <!-- ==========================================
+       Custom Interactive Cursor
+       ========================================== -->
+  <div class="custom-cursor-dot"></div>
+  <div class="custom-cursor-outline"></div>
+
+  <!-- ==========================================
+       Particle Canvas Background
+       ========================================== -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ==========================================
+       Header / Navigation Bar
+       ========================================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-custom" id="main-nav">
+      <div class="container-fluid">
+        <a class="navbar-brand-custom text-gradient" href="#home" aria-label="Siva Rupan Home">
+          <i class="fa-solid fa-code me-2"></i>Siva Rupan K.
+        </a>
+        
+        <div class="d-flex align-items-center gap-2 d-lg-none">
+          <button class="theme-toggle-btn" id="theme-toggle-mobile" aria-label="Toggle theme">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+          <button class="navbar-toggler-custom" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse navbar-collapse-custom justify-content-end" id="navbarNav">
+          <ul class="navbar-nav align-items-center gap-2 text-center">
+            <li class="nav-item">
+              <a class="nav-link-custom active" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-custom" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-custom" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-custom" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-custom" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-custom" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link-custom" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item d-none d-lg-block ms-2">
+              <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle theme">
+                <i class="fa-solid fa-sun"></i>
+              </button>
+            </li>
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a class="btn-premium btn-premium-primary py-2 px-4" href="SIVARUPAN K_Resume.pdf" download="SIVARUPAN_K_Resume.pdf" aria-label="Download Resume PDF">
+                <i class="fa-solid fa-download"></i> Resume
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         Hero Section
+         ========================================== -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+            <h2 class="hero-subtitle">Welcome to my Digital Space</h2>
+            <h1 class="hero-title">
+              Hi, I'm <span class="text-gradient">Siva Rupan K.</span>
+            </h1>
+            <h2 class="h3 mb-4 fw-semibold d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+              <span>I am a </span>
+              <span class="text-gradient"><span class="typed-text"></span><span class="typed-cursor">|</span></span>
+            </h2>
+            <p class="hero-description">
+              Passionate Electronics and Communication Engineering undergraduate with expertise in Full-Stack Web Development, AI Automation, API Integration, and IoT systems. I build real-time software systems, automated workflows, and scalable web solutions.
+            </p>
+            <div class="hero-cta">
+              <a href="SIVARUPAN K_Resume.pdf" download="SIVARUPAN_K_Resume.pdf" class="btn-premium btn-premium-primary" aria-label="Download Resume PDF">
+                <i class="fa-solid fa-file-pdf"></i> Download Resume
+              </a>
+              <a href="#projects" class="btn-premium btn-premium-secondary" aria-label="Scroll to projects">
+                <i class="fa-solid fa-briefcase"></i> View Projects
+              </a>
+              <a href="#contact" class="btn-premium btn-premium-secondary" aria-label="Scroll to contact">
+                <i class="fa-solid fa-envelope"></i> Contact Me
+              </a>
+            </div>
+          </div>
+          
+          <div class="col-lg-5 mt-5 mt-lg-0" data-aos="zoom-in" data-aos-duration="1000">
+            <div class="profile-graphic-container">
+              <div class="profile-circle-outer"></div>
+              <div class="profile-circle-mid"></div>
+              <div class="profile-avatar-wrapper">
+                <i class="fa-solid fa-user-astronaut"></i>
+              </div>
+              <div class="floating-pill pill-1">
+                <i class="fa-solid fa-bolt text-warning animate-pulse"></i>
+                <span>AI Automation</span>
+              </div>
+              <div class="floating-pill pill-2">
+                <i class="fa-solid fa-microchip text-info"></i>
+                <span>IoT Systems</span>
+              </div>
+              <div class="floating-pill pill-3">
+                <i class="fa-solid fa-desktop"></i>
+                <span>Full-Stack Development</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         About Section
+         ========================================== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h2 class="section-title">About Me</h2>
+            <h3 class="h4 fw-bold text-gradient mb-3">Siva Rupan K</h3>
+            <p class="text-secondary leading-relaxed">
+              I am currently pursuing my Bachelor of Engineering in Electronics and Communication Engineering. Bridging the gap between hardware and software, I specialize in combining full-stack architectures with physical IoT modules and intelligent automation pipelines.
+            </p>
+            <p class="text-secondary leading-relaxed mb-4">
+              My core drive is solving real-world challenges through code and automation. From building autonomous systems with Arduino to engineering advanced backend API layers and automating n8n pipelines, I create efficient, modular, and scalable software ecosystems.
+            </p>
+            
+            <div class="about-features">
+              <div class="about-feature-item">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>ECE Undergraduate</span>
+              </div>
+              <div class="about-feature-item">
+                <i class="fa-solid fa-terminal"></i>
+                <span>Full-Stack Web Dev</span>
+              </div>
+              <div class="about-feature-item">
+                <i class="fa-solid fa-robot"></i>
+                <span>AI Automation Analyst</span>
+              </div>
+              <div class="about-feature-item">
+                <i class="fa-solid fa-microchip"></i>
+                <span>IoT Architect</span>
+              </div>
+              <div class="about-feature-item">
+                <i class="fa-solid fa-lightbulb"></i>
+                <span>Dedicated Problem Solver</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-6 mt-5 mt-lg-0" data-aos="fade-up" data-aos-delay="300">
+            <div class="counter-grid">
+              <div class="glass-card counter-card">
+                <div class="counter-number" data-target="12" data-suffix="+">0</div>
+                <div class="counter-label">Projects Built</div>
+              </div>
+              <div class="glass-card counter-card">
+                <div class="counter-number" data-target="8" data-suffix="+">0</div>
+                <div class="counter-label">Certifications</div>
+              </div>
+              <div class="glass-card counter-card">
+                <div class="counter-number" data-target="15" data-suffix="+">0</div>
+                <div class="counter-label">Tech Learned</div>
+              </div>
+              <div class="glass-card counter-card">
+                <div class="counter-number" data-target="3" data-suffix="+">0</div>
+                <div class="counter-label">Years of Dev</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Skills Section
+         ========================================== -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <h2 class="section-title section-title-center" data-aos="fade-up">My Expertise</h2>
+        
+        <div class="row g-4 justify-content-center">
+          
+          <!-- Programming Card -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card skill-card">
+              <div class="skill-card-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-3">Programming Languages</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Python</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>JavaScript</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="80%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frontend Card -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card skill-card">
+              <div class="skill-card-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-3">Frontend Development</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>HTML5</span>
+                    <span>95%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="95%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>CSS3</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="85%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Bootstrap 5</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend & Database Card -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="glass-card skill-card">
+              <div class="skill-card-icon">
+                <i class="fa-solid fa-server"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-3">Backend &amp; Databases</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Python Backend</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>API Integration</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="85%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>SQL Databases</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="80%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI & Automation Card -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="glass-card skill-card">
+              <div class="skill-card-icon">
+                <i class="fa-solid fa-gears"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-3">AI &amp; Workflows</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>n8n Workflow Automation</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="85%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Generative AI Workflows</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="80%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Prompt Engineering</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- IoT & Embedded Card -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card skill-card">
+              <div class="skill-card-icon">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-3">IoT &amp; Embedded Systems</h3>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Arduino IDE</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="90%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Embedded C/C++ Systems</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="80%"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-item-info">
+                    <span>Sensors &amp; Automation</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-container">
+                    <div class="skill-progress-bar" data-width="85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Projects Section
+         ========================================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <h2 class="section-title section-title-center" data-aos="fade-up">Featured Work</h2>
+        
+        <!-- Filter Controls -->
+        <div class="filter-btn-group" data-aos="fade-up" data-aos-delay="100">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="ai-automation">AI &amp; Automation</button>
+          <button class="filter-btn" data-filter="iot">IoT &amp; Hardware</button>
+          <button class="filter-btn" data-filter="web-software">Software &amp; Web</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="project-grid" data-aos="fade-up" data-aos-delay="200">
+          
+          <!-- Project 1 -->
+          <div class="glass-card project-card" data-category="ai-automation">
+            <div class="project-card-image">
+              <i class="fa-solid fa-podcast"></i>
+            </div>
+            <div class="project-card-content">
+              <h3 class="project-card-title fw-bold">AI Podcast Generator</h3>
+              <p class="project-card-text">
+                Built an automated podcast generation system where entering a title automatically triggers an advanced workflow to produce a ready-to-stream 2–3 minute AI-powered audio podcast.
+              </p>
+              <div class="project-card-tech">
+                <span class="badge-custom">n8n</span>
+                <span class="badge-custom">Generative AI</span>
+                <span class="badge-custom">Automation</span>
+              </div>
+              <a href="https://github.com" target="_blank" class="project-card-link" aria-label="View AI Podcast Generator source on GitHub">
+                View Source Code <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="glass-card project-card" data-category="iot">
+            <div class="project-card-image">
+              <i class="fa-solid fa-shoe-prints"></i>
+            </div>
+            <div class="project-card-content">
+              <h3 class="project-card-title fw-bold">Smart Shoe for Safety &amp; Automation</h3>
+              <p class="project-card-text">
+                Designed a smart shoe specifically targeted at protecting visually impaired and elderly individuals. Includes ultrasonic-based obstacle detection alerts and self-power generating modules.
+              </p>
+              <div class="project-card-tech">
+                <span class="badge-custom">Arduino</span>
+                <span class="badge-custom">Ultrasonic Sensor</span>
+                <span class="badge-custom">Piezoelectric Tech</span>
+              </div>
+              <a href="https://github.com" target="_blank" class="project-card-link" aria-label="View Smart Shoe project details">
+                View Project Files <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="glass-card project-card" data-category="iot">
+            <div class="project-card-image">
+              <i class="fa-solid fa-faucet-drip"></i>
+            </div>
+            <div class="project-card-content">
+              <h3 class="project-card-title fw-bold">Smart Water Tap System</h3>
+              <p class="project-card-text">
+                Developed an automated water management system that prevents water overflow and waste by integrating real-time ultrasonic depth sensing with automatic valve cutoff controls.
+              </p>
+              <div class="project-card-tech">
+                <span class="badge-custom">Arduino</span>
+                <span class="badge-custom">IoT Sensors</span>
+                <span class="badge-custom">Solenoid Valve</span>
+              </div>
+              <a href="https://github.com" target="_blank" class="project-card-link" aria-label="View Smart Water Tap system details">
+                View Architecture <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="glass-card project-card" data-category="web-software">
+            <div class="project-card-image">
+              <i class="fa-solid fa-money-bill-transfer"></i>
+            </div>
+            <div class="project-card-content">
+              <h3 class="project-card-title fw-bold">Currency Exchanger</h3>
+              <p class="project-card-text">
+                Built a real-time currency conversion application utilizing Python, implementing RESTful API calls to query dynamic, live exchange rate systems instantly.
+              </p>
+              <div class="project-card-tech">
+                <span class="badge-custom">Python</span>
+                <span class="badge-custom">Exchange Rate API</span>
+                <span class="badge-custom">JSON Integration</span>
+              </div>
+              <a href="https://github.com" target="_blank" class="project-card-link" aria-label="View Currency Exchanger project on GitHub">
+                View Source Code <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="glass-card project-card" data-category="iot">
+            <div class="project-card-image">
+              <i class="fa-solid fa-house-laptop"></i>
+            </div>
+            <div class="project-card-content">
+              <h3 class="project-card-title fw-bold">Sound Activated Home Automation</h3>
+              <p class="project-card-text">
+                Designed and manufactured a sound and clap-controlled home automation system which switches household appliances dynamically via electronic relays upon sound input.
+              </p>
+              <div class="project-card-tech">
+                <span class="badge-custom">Arduino</span>
+                <span class="badge-custom">KY-037 Sound Sensor</span>
+                <span class="badge-custom">Relay Module</span>
+              </div>
+              <a href="https://github.com" target="_blank" class="project-card-link" aria-label="View Sound Activated Home Automation repository">
+                View Schematic <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Education Section
+         ========================================== -->
+    <section class="education-section" id="education">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Education</h2>
+        
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-12">
+            <div class="glass-card education-timeline-card">
+              <div class="timeline-item">
+                <div class="timeline-date">2023 – 2027</div>
+                <h3 class="timeline-title fw-bold">Bachelor of Engineering</h3>
+                <h4 class="timeline-institution">Rajalakshmi Institute of Technology</h4>
+                <p class="text-secondary mb-2">Specializing in Electronics and Communication Engineering (ECE).</p>
+                <div class="timeline-gpa">CGPA: 7.98</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Certifications Section
+         ========================================== -->
+    <section class="certifications-section" id="certifications">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Certifications</h2>
+        
+        <div class="certification-grid" data-aos="fade-up" data-aos-delay="100">
+          
+          <!-- Cert 1 -->
+          <div class="glass-card cert-card">
+            <div class="cert-icon">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <div>
+              <h3 class="cert-title fw-bold">Python Programming</h3>
+              <p class="cert-provider mb-1">NxtWave</p>
+              <span class="cert-verified"><i class="fa-solid fa-certificate"></i> Verified Credential</span>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="glass-card cert-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div>
+              <h3 class="cert-title fw-bold">SQL Database</h3>
+              <p class="cert-provider mb-1">NxtWave</p>
+              <span class="cert-verified"><i class="fa-solid fa-certificate"></i> Verified Credential</span>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="glass-card cert-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-window-maximize"></i>
+            </div>
+            <div>
+              <h3 class="cert-title fw-bold">HTML CSS Bootstrap</h3>
+              <p class="cert-provider mb-1">NxtWave</p>
+              <span class="cert-verified"><i class="fa-solid fa-certificate"></i> Verified Credential</span>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="glass-card cert-card">
+            <div class="cert-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <div>
+              <h3 class="cert-title fw-bold">Embedded Systems</h3>
+              <p class="cert-provider mb-1">RD INFRO TECHNOLOGY</p>
+              <span class="cert-verified"><i class="fa-solid fa-certificate"></i> Verified Credential</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Experience & Leadership Section
+         ========================================== -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Experience &amp; Leadership</h2>
+        
+        <div class="row" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-12">
+            <div class="glass-card experience-card">
+              <div class="exp-header">
+                <div class="exp-role-info">
+                  <h3 class="fw-bold">Public Relations Officer</h3>
+                  <div class="exp-org">NSS Club</div>
+                </div>
+                <div class="exp-date">Active Member</div>
+              </div>
+              
+              <div class="exp-body">
+                <h4 class="fw-bold">Key Initiatives &amp; Responsibilities</h4>
+                <ul class="exp-list p-0">
+                  <li class="exp-list-item">Coordinated community service campaigns and ecological projects.</li>
+                  <li class="exp-list-item">Organized lake clean-up drives in neighboring regions to raise environmental awareness.</li>
+                  <li class="exp-list-item">Managed food distribution programs for underprivileged local communities.</li>
+                  <li class="exp-list-item">Directed social awareness campaigns on public health, safety, and digital literacy.</li>
+                  <li class="exp-list-item">Supervised and coordinated teams of student volunteers to execute events efficiently.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         Contact Section
+         ========================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+        
+        <div class="row g-4">
+          <!-- Info Column -->
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info-wrapper">
+              <h3 class="h4 fw-bold mb-3">Let's build something epic!</h3>
+              <p class="text-secondary">
+                Have a project idea, dynamic automation request, hardware challenge, or internship opportunity? Drop me a line, and let's coordinate.
+              </p>
+              
+              <div class="glass-card contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-info-content">
+                  <h4>Email Me</h4>
+                  <p><a href="mailto:srupan005@gmail.com">srupan005@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="glass-card contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-info-content">
+                  <h4>Location</h4>
+                  <p>Chennai, India</p>
+                </div>
+              </div>
+
+              <div class="glass-card contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div class="contact-info-content">
+                  <h4>LinkedIn</h4>
+                  <p><a href="https://www.linkedin.com/in/siva-rupan/" target="_blank" rel="noopener noreferrer">linkedin.com/in/sivarupan</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Form Column -->
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+            <div class="glass-card contact-form-card">
+              <form id="contact-form" novalidate>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <input type="text" id="name" class="form-control-custom" placeholder=" " required>
+                      <label for="name" class="form-label-custom">Full Name</label>
+                      <div class="form-feedback">Name is required.</div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group-custom">
+                      <input type="email" id="email" class="form-control-custom" placeholder=" " required>
+                      <label for="email" class="form-label-custom">Email Address</label>
+                      <div class="form-feedback">Provide a valid email address.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group-custom">
+                  <input type="text" id="subject" class="form-control-custom" placeholder=" " required>
+                  <label for="subject" class="form-label-custom">Subject</label>
+                  <div class="form-feedback">Subject is required.</div>
+                </div>
+                <div class="form-group-custom">
+                  <textarea id="message" class="form-control-custom" rows="5" placeholder=" " required></textarea>
+                  <label for="message" class="form-label-custom">Your Message</label>
+                  <div class="form-feedback">Message is required.</div>
+                </div>
+                
+                <button type="submit" class="btn-premium btn-premium-primary w-100 py-3 d-flex justify-content-center" aria-label="Submit contact form">
+                  <i class="fa-solid fa-paper-plane me-2"></i> Send Message
+                </button>
+                
+                <div id="form-status" class="form-status-alert alert"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       Footer Section
+       ========================================== -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        
+        <div class="col-md-6 col-lg-5">
+          <div class="footer-logo text-gradient">Siva Rupan K.</div>
+          <p class="footer-description">
+            Undergraduate ECE student, developer, and builder blending web platforms with advanced AI workflow orchestrators and hardware automation systems.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://github.com/Sivarupan-05" target="_blank" class="social-icon-btn" aria-label="Visit Siva Rupan on GitHub" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/siva-rupan/" target="_blank" class="social-icon-btn" aria-label="Visit Siva Rupan on LinkedIn" rel="noopener noreferrer">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:srupan005@gmail.com" class="social-icon-btn" aria-label="Email Siva Rupan">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="col-6 col-md-3 col-lg-3 offset-lg-1">
+          <h3 class="footer-nav-title">Quick Links</h3>
+          <ul class="footer-nav-links p-0">
+            <li><a href="#home" class="footer-nav-link">Home</a></li>
+            <li><a href="#about" class="footer-nav-link">About</a></li>
+            <li><a href="#skills" class="footer-nav-link">Skills</a></li>
+            <li><a href="#projects" class="footer-nav-link">Projects</a></li>
+            <li><a href="#education" class="footer-nav-link">Education</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h3 class="footer-nav-title">Contact &amp; Status</h3>
+          <ul class="footer-nav-links p-0 mb-3">
+            <li><a href="mailto:srupan005@gmail.com" class="footer-nav-link">srupan005@gmail.com</a></li>
+            <li><span class="footer-nav-link">+91 90255 585889</span></li>
+            <li><span class="footer-nav-link">Chennai, India</span></li>
+            
+          </ul>
+          <div class="footer-system-status">
+            <div class="status-dot"></div>
+            <span>System Active</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="copyright-text">&copy; 2026 Siva Rupan K. All Rights Reserved.</p>
+        <p class="copyright-text mt-2 mt-md-0">Created with Engineering</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       Scroll To Top Button
+       ========================================== -->
+  <button id="scroll-to-top" aria-label="Scroll to top of page">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ==========================================
+       JavaScript Libraries
+       ========================================== -->
+  <!-- Bootstrap 5 Bundle JS (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- AOS Scroll Animation JS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+  <!-- Custom Application Script -->
+  <script src="script.js"></script>
+</body>
+</html>
